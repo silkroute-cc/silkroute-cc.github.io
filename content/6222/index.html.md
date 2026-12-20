@@ -1,0 +1,13 @@
+# 央视、中国新闻网、新华社等媒体持续关注东海岸铁路、马中关丹国际物流园
+
+- Route: /6222/
+- Language: und
+- Type: post
+- Review Status: published
+- Canonical: https://silkroute.cc/6222/
+
+马来西亚东海岸铁路一期工程已于11月6日开启试运行，12月12日正式通车运营。新华社、央视新闻、中国新闻网、中国新闻周刊、凤凰卫视、中国日报网等国内主流媒体持续聚焦，与铁路通车热度同频升温的还有坐落于关丹湾畔的马中关丹国际物流园。园区“港-铁-园”三位一体的发展新格局，成为各大媒体解读东海岸铁路价值的核心落点。
+
+## Body
+
+马来西亚东海岸铁路项目中马合作的标志性项目，投运后将成为贯通马来半岛东西海岸的交通大动脉，在带动沿线经济社会发展的同时，为提升地区互联互通水平、深化中国—东盟共同体建设注入强劲动能。项目一期工程已于11月6日开启试运行，12月12日正式通车运营。近期，新华社、央视新闻、中国新闻网等国内主流媒体持续聚焦，与铁路通车热度同频升温的，是坐落于关丹湾畔的马中关丹国际物流园。伴随通车节点临近，园区 “港-铁-园” 三位一体的发展新格局，成为各大媒体解读东海岸铁路价值的核心落点。让我们跟随记者的镜头，体验这条连通未来的“共赢之路”。   新华社   铁轨通海港 解锁马来西亚产业新走廊 [点击图片浏览报道原文▲](<https://mp.weixin.qq.com/s?__biz=Mzg2ODg3OTI1Mw%3D%3D&amp;mid=2247516935&amp;idx=1&amp;sn=74565b773fa83e75cd55ae079896e332&amp;scene=21#wechat_redirect>) 新闻联播   中企承建的马来西亚东海岸铁路一期工程正式开通 [点击图片浏览报道原文▲](<https://mp.weixin.qq.com/s?__biz=MzIxNzU1NTQwNQ%3D%3D&amp;mid=2247752947&amp;idx=2&amp;sn=bfff4ea6b4759cdd789fc42c49f25b94&amp;scene=21#wechat_redirect>) 央视新闻   “马东铁”12日正式开通运营 一起打卡马来西亚火车站之外的故事     ▲报道原文： [https://baijiahao.baidu.com/s?id=1884182910271713494&amp;wfr=spider&amp;for=pc](<https://baijiahao.baidu.com/s?id=1884182910271713494&amp;wfr=spider&amp;for=pc>) 中国新闻网   探访马中关丹国际物流园：马东铁打通物流脉络 重塑区域产业格局     ▲ 报道原文： [https://baijiahao.baidu.com/s?id=1884205077309278280&amp;wfr=spider&amp;for=pc](<https://baijiahao.baidu.com/s?id=1884205077309278280&amp;wfr=spider&amp;for=pc>) 中国新闻周刊   旗舰工程马东铁，通车了 [点击图片浏览报道原文▲](<https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw%3D%3D&amp;mid=2651772880&amp;idx=1&amp;sn=7e4d40a2656f6798632259e5e7122f87&amp;scene=21#wechat_redirect>) 凤凰卫视   凤凰记者探访马来西亚东海岸铁路：穿山越岭打造绿色惠民通道     ▲ 报道原文： [https://auto.ifeng.com/c/8yWXmseA9Np](<https://auto.ifeng.com/c/8yWXmseA9Np>) 中国日报网   通车倒计时\!中企承建马来西亚东海岸铁路即将开通客运服务     ▲ 报道原文： [https://baijiahao.baidu.com/s?id=1884107770840992976&amp;wfr=spider&amp;for=pc](<https://baijiahao.baidu.com/s?id=1884107770840992976&amp;wfr=spider&amp;for=pc>) 星球研究所   中国，怎么总在修铁路？！！ [点击图片浏览报道原文▲](<https://mp.weixin.qq.com/s?__biz=MzIyOTQ1OTYzMw%3D%3D&amp;mid=2247953031&amp;idx=1&amp;sn=225194f4549a287f94d601bcf2cb4e0b&amp;scene=21#wechat_redirect>) 地球知识局   刚刚，中国耗费10年，终于在东南亚打穿了一个半岛！ ！ [点击图片浏览报道原文▲](<https://mp.weixin.qq.com/s?__biz=MzkyNzIwODI3OA%3D%3D&amp;mid=2247687677&amp;idx=1&amp;sn=c1f555077fc177418bf0b3caa95f696e&amp;scene=21#wechat_redirect>) 与东海岸铁路的通车热潮同频升腾的，是关丹湾畔马中关丹国际物流园的产业新局。园区 “港铁园” 三位一体的发展范式，正成为新华社、央广网、中国新闻网等主流媒体解读这条黄金通道长远价值的核心锚点。   而令人瞩目的不止是 665 公里钢轨纵贯山海的震撼，更是通道优势向产业胜势转化的生动实践：当港口的深蓝禀赋、铁路的陆向纵深与园区的产业承载力深度融合，当过境流量沉淀为扎根产能，当基建联通延伸至规则与发展理念的融通，中马 “两国双园” 的跨境合作便有了更坚实的实体支撑。未来，马中关丹国际物流园将持续释放港-铁-园联动协同的独有优势，充分把握双边政策红利，推动中马企业优势互补、共生共赢，着力打造中马高质量共建 “一带一路” 具有标杆价值的产业合作示范平台。欢迎意向企业咨询入驻！     图|马中关丹国际物流园规划示意
